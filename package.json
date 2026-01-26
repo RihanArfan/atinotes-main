@@ -31,7 +31,7 @@
     "eslint": "^9.35.0",
     "typescript": "^5.9.2",
     "vue-tsc": "^3.0.7",
-    "wrangler": "^4.37.1"
+    "wrangler": "^4.59.1"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
